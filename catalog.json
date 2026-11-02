@@ -1,0 +1,134 @@
+[
+  {
+    "slug": "quickstart",
+    "title": "Quickstart",
+    "group": "Start here",
+    "description": "Connect a client, send a trusted event, and verify the result."
+  },
+  {
+    "slug": "authentication",
+    "title": "Keys and consent",
+    "group": "Start here",
+    "description": "Choose the correct credential and protect customer identity."
+  },
+  {
+    "slug": "api",
+    "title": "REST API overview",
+    "group": "API",
+    "description": "Base URL, authentication, endpoint directory, and response conventions."
+  },
+  {
+    "slug": "links",
+    "title": "Server links",
+    "group": "API",
+    "description": "Create, list, read, and update links with stable keys."
+  },
+  {
+    "slug": "events",
+    "title": "Events and revenue",
+    "group": "API",
+    "description": "Event fields, attribution, idempotency, purchases, and refunds."
+  },
+  {
+    "slug": "client-api",
+    "title": "Client API",
+    "group": "API",
+    "description": "Resolve links, share, match installs, and claim referral codes."
+  },
+  {
+    "slug": "webhooks",
+    "title": "Event webhooks",
+    "group": "API",
+    "description": "Verify signatures, deduplicate deliveries, and handle retries."
+  },
+  {
+    "slug": "errors",
+    "title": "Errors and retries",
+    "group": "API",
+    "description": "Recover safely from invalid requests, limits, and transient failures."
+  },
+  {
+    "slug": "mcp",
+    "title": "Connect with MCP",
+    "group": "MCP",
+    "description": "Connect an assistant using a scoped, expiring workspace token."
+  },
+  {
+    "slug": "mcp-tools",
+    "title": "MCP tool reference",
+    "group": "MCP",
+    "description": "Tool inputs, permissions, prompts, resources, and error handling."
+  },
+  {
+    "slug": "migration",
+    "title": "Migrate links",
+    "group": "MCP",
+    "description": "Preview Branch exports, review unsupported controls, and migrate safely."
+  },
+  {
+    "slug": "sdks",
+    "title": "Choose an SDK",
+    "group": "SDKs",
+    "description": "Release-pinned installation for JavaScript, mobile, and Flutter."
+  },
+  {
+    "slug": "sdk-javascript",
+    "title": "JavaScript",
+    "group": "SDKs",
+    "description": "Browser and server setup, consent, events, queues, and API methods."
+  },
+  {
+    "slug": "sdk-react-native",
+    "title": "React Native",
+    "group": "SDKs",
+    "description": "Native link listeners, storage, install matching, and lifecycle."
+  },
+  {
+    "slug": "sdk-expo",
+    "title": "Expo",
+    "group": "SDKs",
+    "description": "Config plugin, native builds, associations, and runtime integration."
+  },
+  {
+    "slug": "sdk-ios",
+    "title": "iOS",
+    "group": "SDKs",
+    "description": "Swift Package Manager, Universal Links, and native attribution."
+  },
+  {
+    "slug": "sdk-android",
+    "title": "Android",
+    "group": "SDKs",
+    "description": "Kotlin setup, App Links, Play referrers, and event delivery."
+  },
+  {
+    "slug": "sdk-flutter",
+    "title": "Flutter",
+    "group": "SDKs",
+    "description": "Dart integration, platform channels, routing, and consent."
+  },
+  {
+    "slug": "domains",
+    "title": "Domains and mobile links",
+    "group": "Guides",
+    "description": "DNS, verified domains, Universal Links, and Android App Links."
+  },
+  {
+    "slug": "testing",
+    "title": "Test your integration",
+    "group": "Guides",
+    "description": "Verify real app events, retries, consent, and revenue boundaries."
+  },
+  {
+    "slug": "security",
+    "title": "Security and privacy",
+    "group": "Guides",
+    "description": "Secret storage, consent withdrawal, data minimization, and reporting."
+  },
+  {
+    "slug": "releases",
+    "title": "Releases and support",
+    "group": "Guides",
+    "description": "Versioning, upgrade checks, contribution paths, and support."
+  }
+]

@@ -6,6 +6,12 @@
     "description": "Connect a client, send a trusted event, and verify the result."
   },
   {
+    "slug": "workspace",
+    "title": "Workspace console",
+    "group": "Start here",
+    "description": "Find the controls and source records for each workspace screen."
+  },
+  {
     "slug": "authentication",
     "title": "Keys and consent",
     "group": "Start here",
@@ -30,6 +36,12 @@
     "description": "Event fields, attribution, idempotency, purchases, and refunds."
   },
   {
+    "slug": "analytics",
+    "title": "Analytics API",
+    "group": "API",
+    "description": "Query clicks, leads and sales by place, device and source, and report your own redirects."
+  },
+  {
     "slug": "client-api",
     "title": "Client API",
     "group": "API",
@@ -52,6 +64,12 @@
     "title": "Connect with MCP",
     "group": "MCP",
     "description": "Connect an assistant using a scoped, expiring workspace token."
+  },
+  {
+    "slug": "mcp-clients",
+    "title": "Set up AI clients",
+    "group": "MCP",
+    "description": "Claude, ChatGPT, Perplexity, Grok, Gemini, Cursor, VS Code, Codex, and more."
   },
   {
     "slug": "mcp-tools",

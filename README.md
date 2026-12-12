@@ -14,11 +14,13 @@ Public integration guides for LinkRunway's REST API, MCP server, and six SDKs. R
 
 ### Start here
 
+- [Workspace console](docs/workspace.md) — Find the controls and source records for each workspace screen.
 - [Quickstart](docs/quickstart.md) — Connect a client, send a trusted event, and verify the result.
 - [Keys and consent](docs/authentication.md) — Choose the correct credential and protect customer identity.
 
 ### API
 
+- [Analytics API](docs/analytics.md) — Query clicks, leads and sales by place, device and source, and report your own redirects.
 - [REST API overview](docs/api.md) — Base URL, authentication, endpoint directory, and response conventions.
 - [Server links](docs/links.md) — Create, list, read, and update links with stable keys.
 - [Events and revenue](docs/events.md) — Event fields, attribution, idempotency, purchases, and refunds.
@@ -28,6 +30,7 @@ Public integration guides for LinkRunway's REST API, MCP server, and six SDKs. R
 
 ### MCP
 
+- [Set up AI clients](docs/mcp-clients.md) — Claude, ChatGPT, Perplexity, Grok, Gemini, Cursor, VS Code, Codex, and more.
 - [Connect with MCP](docs/mcp.md) — Connect an assistant using a scoped, expiring workspace token.
 - [MCP tool reference](docs/mcp-tools.md) — Tool inputs, permissions, prompts, resources, and error handling.
 - [Migrate links](docs/migration.md) — Preview Branch exports, review unsupported controls, and migrate safely.

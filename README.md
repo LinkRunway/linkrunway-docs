@@ -49,6 +49,24 @@ Public integration guides for LinkRunway's REST API, MCP server, and six SDKs. R
 - [Security and privacy](docs/security.md) — Secret storage, consent withdrawal, data minimization, and reporting.
 - [Releases and support](docs/releases.md) — Versioning, upgrade checks, contribution paths, and support.
 
+### Plans and features
+
+- [Pro plan](docs/plan-pro.md) — Run one workspace with up to 2,500 recorded views per month.
+- [Business plan](docs/plan-business.md) — Share 25,000 monthly views across up to 50 workspaces.
+- [Enterprise plan](docs/plan-enterprise.md) — Plan for higher traffic, more workspaces, or enterprise sign-in.
+- [Monthly views and allowances](docs/monthly-views.md) — Check what counts as a view and when a monthly allowance resets.
+- [Workspace coverage](docs/workspace-coverage.md) — Find the paying workspace and check which workspaces share its allowance.
+- [Trials and billing](docs/subscription-trials.md) — Start a trial, check the first charge date and manage a failed payment.
+- [First- and last-touch attribution](docs/touch-attribution.md) — Understand which eligible link visit gets credit for a conversion.
+- [Partner commissions and payouts](docs/partner-commissions.md) — Follow a referral from verified revenue to a reviewed commission and payout.
+- [Webhooks, postbacks and exports](docs/event-delivery.md) — Choose a delivery method for your backend, ad network or reporting team.
+- [Campaign cost and ROAS](docs/campaign-return.md) — Compare reported campaign spend with attributed revenue in the same currency.
+- [Cohorts and lifetime value](docs/customer-cohorts.md) — Compare retention and customer value for groups acquired over the same period.
+- [Fraud rules and Apple attribution](docs/fraud-and-apple-attribution.md) — Inspect fraud decisions and interpret Apple attribution reports.
+- [Audiences and retention controls](docs/audiences-and-retention.md) — Review segment membership, consent and workspace data retention.
+- [Enterprise single sign-on](docs/enterprise-sso.md) — Connect a verified work domain to an OpenID Connect identity provider.
+- [Enterprise deployment planning](docs/deployment-planning.md) — Scope the workspaces, domains, integrations and checks for a rollout.
+
 ## Use this repository
 
 Clone this repository independently of the SDK repositories:

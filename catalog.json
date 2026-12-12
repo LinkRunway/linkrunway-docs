@@ -130,5 +130,95 @@
     "title": "Releases and support",
     "group": "Guides",
     "description": "Versioning, upgrade checks, contribution paths, and support."
+  },
+  {
+    "slug": "plan-pro",
+    "title": "Pro plan",
+    "group": "Plans and features",
+    "description": "Run one workspace with up to 2,500 recorded views per month."
+  },
+  {
+    "slug": "plan-business",
+    "title": "Business plan",
+    "group": "Plans and features",
+    "description": "Share 25,000 monthly views across up to 50 workspaces."
+  },
+  {
+    "slug": "plan-enterprise",
+    "title": "Enterprise plan",
+    "group": "Plans and features",
+    "description": "Plan for higher traffic, more workspaces, or enterprise sign-in."
+  },
+  {
+    "slug": "monthly-views",
+    "title": "Monthly views and allowances",
+    "group": "Plans and features",
+    "description": "Check what counts as a view and when a monthly allowance resets."
+  },
+  {
+    "slug": "workspace-coverage",
+    "title": "Workspace coverage",
+    "group": "Plans and features",
+    "description": "Find the paying workspace and check which workspaces share its allowance."
+  },
+  {
+    "slug": "subscription-trials",
+    "title": "Trials and billing",
+    "group": "Plans and features",
+    "description": "Start a trial, check the first charge date and manage a failed payment."
+  },
+  {
+    "slug": "touch-attribution",
+    "title": "First- and last-touch attribution",
+    "group": "Plans and features",
+    "description": "Understand which eligible link visit gets credit for a conversion."
+  },
+  {
+    "slug": "partner-commissions",
+    "title": "Partner commissions and payouts",
+    "group": "Plans and features",
+    "description": "Follow a referral from verified revenue to a reviewed commission and payout."
+  },
+  {
+    "slug": "event-delivery",
+    "title": "Webhooks, postbacks and exports",
+    "group": "Plans and features",
+    "description": "Choose a delivery method for your backend, ad network or reporting team."
+  },
+  {
+    "slug": "campaign-return",
+    "title": "Campaign cost and ROAS",
+    "group": "Plans and features",
+    "description": "Compare reported campaign spend with attributed revenue in the same currency."
+  },
+  {
+    "slug": "customer-cohorts",
+    "title": "Cohorts and lifetime value",
+    "group": "Plans and features",
+    "description": "Compare retention and customer value for groups acquired over the same period."
+  },
+  {
+    "slug": "fraud-and-apple-attribution",
+    "title": "Fraud rules and Apple attribution",
+    "group": "Plans and features",
+    "description": "Inspect fraud decisions and interpret Apple attribution reports."
+  },
+  {
+    "slug": "audiences-and-retention",
+    "title": "Audiences and retention controls",
+    "group": "Plans and features",
+    "description": "Review segment membership, consent and workspace data retention."
+  },
+  {
+    "slug": "enterprise-sso",
+    "title": "Enterprise single sign-on",
+    "group": "Plans and features",
+    "description": "Connect a verified work domain to an OpenID Connect identity provider."
+  },
+  {
+    "slug": "deployment-planning",
+    "title": "Enterprise deployment planning",
+    "group": "Plans and features",
+    "description": "Scope the workspaces, domains, integrations and checks for a rollout."
   }
 ]
